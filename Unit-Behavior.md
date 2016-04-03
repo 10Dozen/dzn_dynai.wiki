@@ -3,7 +3,7 @@ You can set specific DynAI behavior for editor-placed units (indoor for infantri
 #### Adding Unit Behavior
 There are 2 behaviours available: 
 * "indoor" 
-> (infantry will hold his position and will turn around looking for a targets; if hostiles are detected in close range - infantry may rush to fight hostiles)
+`(infantry will hold his position and will turn around looking for a targets; if hostiles are detected in close range - infantry may rush to fight hostiles)`
 * "vehicle hold" (vehicle will hold it's position, gunner and commander will scan horizon; if hostiles detected - vehicle will not hold it's position and will step in fight according to Arma3 AI FSMs)
 
 ##### Set Unit Variable
