@@ -2,7 +2,7 @@ You can set specific DynAI behavior for editor-placed units (indoor for infantri
 
 #### Adding Unit Behavior
 There are 2 behaviours available: 
-* "indoor" (infantry will hold his position and will turn around looking for a targets; if hostiles are detected in close range - infantry may rush to fight hostiles)
+* "indoor" > (infantry will hold his position and will turn around looking for a targets; if hostiles are detected in close range - infantry may rush to fight hostiles)
 * "vehicle hold" (vehicle will hold it's position, gunner and commander will scan horizon; if hostiles detected - vehicle will not hold it's position and will step in fight according to Arma3 AI FSMs)
 
 ##### Set Unit Variable
@@ -16,4 +16,4 @@ Place GameLogic object and add next code to it's init in the editor:
 Now synchronize all units you want to include to GRS with this GameLogic. It's enough to synchronize single unit from group.
 
 ##### API call
-<tt>[@Unit, @Behavior] call dzn_fnc_dynai_addUnitBehavior</tt> -- where @Unit(OBJECT) is a Infantry Unit or Vehicle (not a crew); @Behavior(STRING) is the name of behavior (see [list](https://github.com/10Dozen/dzn_dynai/wiki/Unit-Behavior#adding-unit-behavior)). You are free to spawn this function.
+<tt>[@Unit, @Behavior] call dzn_fnc_dynai_addUnitBehavior</tt> -- where @Unit(OBJECT) is a Infantry Unit or Vehicle (not a crew); @Behavior(STRING) is the name of behavior (see the list above). You are free to spawn this function.
