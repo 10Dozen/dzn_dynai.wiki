@@ -16,4 +16,4 @@ Place GameLogic object and add next code to it's init in the editor:
 Now synchronize all units you want to include to GRS with this GameLogic. It's enough to synchronize single unit from group.
 
 ##### API call
-<tt>[@Unit, @Behavior] call dzn_fnc_dynai_addUnitBehavior</tt> -- where @Unit(OBJECT) is a Infantry Unit or Vehicle (not a crew); @Behavior(STRING) is the name of behavior (. You are free to spawn this function.
+<tt>[@Unit, @Behavior] call dzn_fnc_dynai_addUnitBehavior</tt> -- where @Unit(OBJECT) is a Infantry Unit or Vehicle (not a crew); @Behavior(STRING) is the name of behavior (see [list](https://github.com/10Dozen/dzn_dynai/wiki/Unit-Behavior#adding-unit-behavior)). You are free to spawn this function.
