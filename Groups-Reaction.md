@@ -17,6 +17,6 @@ Place GameLogic object and add next code to it's init in the editor:
 <tt>this setVariable ["dzn_dynai_canSupport",true];</tt>
 Now synchronize all units you want to include to GRS with this GameLogic. It's enough to synchronize single unit from group.
 
-##### Call Function
+##### API call
 <tt>@Unit or @Group call dzn_fnc_dynai_addGroupAsSupporter</tt> -- where single argument is Unit or Group. You are free to spawn this function.
 
