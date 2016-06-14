@@ -63,8 +63,4 @@ Features:
 
 #### Step 4: Scripting
 Wait until dzn_dynai become initialized by <tt>waitUntil { !isNil "dzn_dynai_initialized" && { dzn_dynai_initialized } };</tt> expression.
-Then use dzn_dynai functions like <tt>dzn_fnc_dynai_activateZone</tt>.
-
-
-
-
+<br />After dzn_dynai is initialize - you can use functions like <tt>dzn_fnc_dynai_activateZone</tt>.
