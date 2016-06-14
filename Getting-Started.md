@@ -12,8 +12,8 @@ Features:
 - Ability to control spawned units (behavior, assign new waypoints)
 
 #### Installation
-- Download latest master branch from repository
-- Extract file to your mission folder
+- Download latest <tt>master</tt> branch from repository
+- Extract files to your mission folder
 
 **dzn_dynai** also includes dzn_commonFunctions (obligatory) and dzn_gear (not obligatory, but allows to easilygear up spawned units with custom gear).
 
@@ -26,4 +26,28 @@ Features:
 
 #### Step 2: DynAI Helper
 - Go to <tt>tools</tt> and open <tt>xmlDynai.html</tt> file with any browser (e.g. Google Chrome).
-- 
+- Populate all fields:
+<br />    
+
+         Name - a name of GameLogic object (e.g. NATO_BasePatrol)
+         Side  - side of the zone. Default Arma3 unit classnames of selected side will be used at Unit References section.
+         Is Zone Active - if checked - activates zone on mission start.
+         
+         Unit References - section that describe what groups will be spawned in zone:
+                  Count of groups - number of the groups of given type that will be spawned in zone.
+                  Add Unit - button to add infantry unit to group template:
+                           Class of unit - unit classname, pre-populated if Side is chosen.
+                           Kit for unit - name of dzn_gear kit that will be assigned to this unit.
+                           Patrol/In building/In Vehicle - type of unit behaviour. Patrol - unit will move on foot, In building - unit will hold position inside buildings, In Vehicle - unit will take specified role in vehicle.
+                  Add Vehicle - button to add vehicle unit to group template (just vehicle, crew should be assigned as Infantry - In Vehicle - "driver"/"gunner"/"commander"/"cargo"):
+                           Class of unit - vehicle classname.
+                           Kit for unit - name of dzn_gear kit that will be assigned to this vehicle.
+         
+         Speed Mode - 
+
+<br />`Name` - a name of GameLogic object (e.g. <tt>NATO_BasePatrol</tt>)
+<br />`Side` - side of the zone. Default Arma3 unit classnames of selected side will be used at Unit References section.
+<br />`Is Zone Active` - if checked - activates zone on mission start.
+<br />`Unit References` - section that describe what groups will be spawned in zone:
+<br />`	Count of groups` - number of the groups of given type that will be spawned in zone.
+<br />`	Add Unit` - button to add infantry unit to group template
