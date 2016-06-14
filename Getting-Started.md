@@ -43,11 +43,14 @@ Features:
                            Class of unit - vehicle classname.
                            Kit for unit - name of dzn_gear kit that will be assigned to this vehicle.
          
-         Speed Mode - 
+         Speed Mode - speed of the units.
+         Behavior - behavior settings for units.
+         Combat Mode - combat settings for units (use Yellow or Red to make units faster in engaging).
+         Formation - formation of groups.
 
-<br />`Name` - a name of GameLogic object (e.g. <tt>NATO_BasePatrol</tt>)
-<br />`Side` - side of the zone. Default Arma3 unit classnames of selected side will be used at Unit References section.
-<br />`Is Zone Active` - if checked - activates zone on mission start.
-<br />`Unit References` - section that describe what groups will be spawned in zone:
-<br />`	Count of groups` - number of the groups of given type that will be spawned in zone.
-<br />`	Add Unit` - button to add infantry unit to group template
+- Click <tt>Create Zone Config</tt> button and copy generated array to <tt>dzn_dynai\Zones.sqf</tt> file.
+- If there are several zones - do not forget to separate arrays with comma
+
+#### Step 3: Setup of dzn_dynai_init
+- Open <tt>dzn_dynai\dzn_dynai_init.sqf</tt> file
+- 
