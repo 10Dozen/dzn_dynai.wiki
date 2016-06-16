@@ -1,3 +1,4 @@
+### DynAI Basic Functions
 - [dzn_fnc_dynai_activateZone](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_activatezone)
 - [dzn_fnc_dynai_isActive](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_isactive)
 - [dzn_fnc_dynai_moveZone](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_movezone)
@@ -9,7 +10,10 @@
 - [dzn_fnc_dynai_getZoneVar](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_getzonevar)
 - [dzn_fnc_dynai_getGroupVar](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_getgroupvar)
 
+### DynAI Behavior Functions
+
 ***
+### DynAI Basic Functions
 ##### dzn_fnc_dynai_activateZone
 `@ZoneLogic call dzn_fnc_dynai_activateZone`
 <br /><br />`INPUT:`
@@ -92,3 +96,6 @@
 <br />`OUTPUT: @Property value (can be any format)`
 <br /><br />Returns value of the given property. Properties are: "list" - (array) list of all available properties; "home" - (object) home zone's game logic; "units" - (array) list of group's units; "vehicles" - (array) list of group's vehicles; "wpset" - (boolean) is group already has waypoints
 
+
+***
+### DynAI Behavior Functions
