@@ -74,7 +74,7 @@
 `[@Name, @Side, @IsActive, @Area, @Keypoints, @Tamplates, @Behaviour] spawn dzn_fnc_dynai_addNewZone `
 <br /><br />`INPUT:`
 <br />`0: STRING	- Zone's name`
-<br />`1: STRING	- Zone's side (e.g. "WEST", "EAST", "INDEP", "CIV")`
+<br />`1: STRING	- Zone's side (e.g. "west", "east", "resistance", "civilian")`
 <br />`2: BOOLEAN	- true - active, false - inactive on creation`
 <br />`3: ARRAY	- List of Locations or Triggers or [Pos3d, WidthX, WidthY, Direction, IsSquare(true/false)]`
 <br />`4: ARRAY or STRING	- Keypoints (array of Pos3ds) or "randomize" to generate waypoints from zone's area`
