@@ -11,6 +11,10 @@
 - [dzn_fnc_dynai_getGroupVar](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_getgroupvar)
 
 ### DynAI Behavior Functions
+- [dzn_fnc_dynai_addGroupAsSupporter] (https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_addgroupassupporter)
+- [dzn_fnc_dynai_addUnitBehavior] (https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_addunitbehavior)
+- [dzn_fnc_dynai_moveGroups] (https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_movegroups)
+- [dzn_fnc_dynai_setGroupsMode] (https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_setgroupsmode)
 
 ***
 ### DynAI Basic Functions
