@@ -61,3 +61,11 @@
 <br />`1: STRING	- Property name (e.g. "isactive", "groups")`
 <br />`OUTPUT: @Property value (can be any format)`
 <br /><br />Returns value of the given property. Properties are: "list" - (array) list of all available properties; "area" - (array) list of zone's locations; "kp"/"points"/"keypoints" - (array) list of zone's keypoints (Pos3ds); "isactive" - (boolean) is zone was activated; "prop"/"properties" - (array) list of zone's basic properties (that were set up with DynAI tool); "init"/"initialized" - (boolean) is zone initialized; "groups" - (array) list of zone's groups  
+
+##### dzn_fnc_dynai_getGroupVar
+`@Property = [@Group, @PropertyName] call dzn_fnc_dynai_getGroupVar`
+<br /><br />`INPUT:`
+<br />`0: GROUP	- Zone's group`
+<br />`1: STRING	- Property name (e.g. "wpSet", "units")`
+<br />`OUTPUT: @Property value (can be any format)`
+<br /><br />Returns value of the given property. Properties are: "list" - (array) list of all available properties; "home" - (object) home zone's game logic; "units" - (array) list of group's units; "vehicles" - (array) list of group's vehicles; "wpset" - (boolean) is group already has waypoints
