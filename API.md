@@ -24,6 +24,19 @@
 <br />`OUTPUT: NULL`
 <br /><br />Moves inactive zone to new position. Zone can be rotated on given angle
 
+##### dzn_fnc_dynai_addNewZone 
+`[@Name, @Side, @IsActive, @Area, @Keypoints, @Tamplates, @Behaviour] spawn dzn_fnc_dynai_addNewZone `
+<br /><br />`INPUT:`
+<br />`0: STRING	- Zone's name`
+<br />`1: STRING	- Zone's side (e.g. "west", "east", "resistance", "civilian")`
+<br />`2: BOOLEAN	- true - active, false - inactive on creation`
+<br />`3: ARRAY	- List of Locations or Triggers or [Pos3d, WidthX, WidthY, Direction, IsSquare(true/false)]`
+<br />`4: ARRAY or STRING	- Keypoints (array of Pos3ds) or "randomize" to generate waypoints from zone's area`
+<br />`5: ARRAY	- Groups templates for zone`
+<br />`6: ARRAY	- Behavior settings in format [Speed mode, Behavior, Combat mode, Formation]`
+<br />`OUTPUT: NULL`
+<br /><br />Creates new DynAI zone according to passed parameters.
+
 ##### dzn_fnc_dynai_getZoneKeypoints
 `@List of Keypoints = @Zone call dzn_fnc_dynai_getZoneKeypoints`
 <br /><br />`INPUT:`
@@ -70,15 +83,3 @@
 <br />`OUTPUT: @Property value (can be any format)`
 <br /><br />Returns value of the given property. Properties are: "list" - (array) list of all available properties; "home" - (object) home zone's game logic; "units" - (array) list of group's units; "vehicles" - (array) list of group's vehicles; "wpset" - (boolean) is group already has waypoints
 
-##### dzn_fnc_dynai_addNewZone 
-`[@Name, @Side, @IsActive, @Area, @Keypoints, @Tamplates, @Behaviour] spawn dzn_fnc_dynai_addNewZone `
-<br /><br />`INPUT:`
-<br />`0: STRING	- Zone's name`
-<br />`1: STRING	- Zone's side (e.g. "west", "east", "resistance", "civilian")`
-<br />`2: BOOLEAN	- true - active, false - inactive on creation`
-<br />`3: ARRAY	- List of Locations or Triggers or [Pos3d, WidthX, WidthY, Direction, IsSquare(true/false)]`
-<br />`4: ARRAY or STRING	- Keypoints (array of Pos3ds) or "randomize" to generate waypoints from zone's area`
-<br />`5: ARRAY	- Groups templates for zone`
-<br />`6: ARRAY	- Behavior settings in format [Speed mode, Behavior, Combat mode, Formation]`
-<br />`OUTPUT: NULL`
-<br /><br />Creates new DynAI zone according to passed parameters.
