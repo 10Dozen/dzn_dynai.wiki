@@ -13,4 +13,13 @@
 <br /><br />`INPUT:`
 <br />`0: OBJECT	- Zone's GameLogic`
 <br />`OUTPUT: BOOLEAN (true - if zone was activated, false - if zone is inactive)`
-<br /><br />Return true if zone was already activated
+<br /><br />Return true if zone was already activated.
+
+##### dzn_fnc_dynai_moveZone
+`[@Zone, @Pos3d, @Direction] call dzn_fnc_dynai_moveZone`
+<br /><br />`INPUT:`
+<br />`0: OBJECT	- Zone's GameLogic`
+<br />`1: POS3d or OBJECT	- New position of the zone as Pos3d or object`
+<br />`2: NUMBER	- (Optional) New direction of the zone (zone will be rotated on given angle)`
+<br />`OUTPUT: NULL`
+<br /><br />Moves inactive zone to new position. Zone can be rotated on given angle
