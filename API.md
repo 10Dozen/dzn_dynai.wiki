@@ -30,3 +30,11 @@
 <br />`0: OBJECT	- Zone's GameLogic`
 <br />`OUTPUT: ARRAY (List of POS3d)`
 <br /><br />Returns the list of zone's keypoints (Pos3d)
+
+##### dzn_fnc_dynai_setZoneKeypoints
+`[@Zone, @List of Keypoint] call dzn_fnc_dynai_getZoneKeypoints`
+<br /><br />`INPUT:`
+<br />`0: OBJECT	- Zone's GameLogic`
+<br />`1: ARRAY	- List of POS3d of new keypoints (e.g. [[100,100,0], [200,200,0]])`
+<br />`OUTPUT: NULL`
+<br /><br />Updates zone's keypoints with new values. If zone already activated - force zone's groups to acquire new waypoints.
