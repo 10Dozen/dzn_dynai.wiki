@@ -1,4 +1,13 @@
-
+- [dzn_fnc_dynai_activateZone](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_activatezone)
+- [dzn_fnc_dynai_isActive](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_isactive)
+- [dzn_fnc_dynai_moveZone](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_movezone)
+- [dzn_fnc_dynai_addNewZone](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_addnewzone)
+- [dzn_fnc_dynai_getZoneKeypoints](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_getzonekeypoints)
+- [dzn_fnc_dynai_setZoneKeypoints](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_setzonekeypoints)
+- [dzn_fnc_dynai_getGroupTemplates](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_getgrouptemplates)
+- [dzn_fnc_dynai_setGroupTemplates](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_setgrouptemplates)
+- [dzn_fnc_dynai_getZoneVar](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_getzonevar)
+- [dzn_fnc_dynai_getGroupVar](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_getgroupvar)
 
 ***
 ##### dzn_fnc_dynai_activateZone
