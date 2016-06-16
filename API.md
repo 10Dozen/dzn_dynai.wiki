@@ -23,3 +23,10 @@
 <br />`2: NUMBER	- (Optional) New direction of the zone (zone will be rotated on given angle)`
 <br />`OUTPUT: NULL`
 <br /><br />Moves inactive zone to new position. Zone can be rotated on given angle
+
+##### dzn_fnc_dynai_getZoneKeypoints
+`@List of Keypoints = @Zone call dzn_fnc_dynai_getZoneKeypoints`
+<br /><br />`INPUT:`
+<br />`0: OBJECT	- Zone's GameLogic`
+<br />`OUTPUT: ARRAY (List of POS3d)`
+<br /><br />Returns the list of zone's keypoints (Pos3d)
