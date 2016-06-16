@@ -38,3 +38,18 @@
 <br />`1: ARRAY	- List of POS3d of new keypoints (e.g. [[100,100,0], [200,200,0]])`
 <br />`OUTPUT: NULL`
 <br /><br />Updates zone's keypoints with new values. If zone already activated - force zone's groups to acquire new waypoints.
+
+##### dzn_fnc_dynai_getGroupTemplates
+`@Templates = @Zone call dzn_fnc_dynai_getGroupTemplates`
+<br /><br />`INPUT:`
+<br />`0: OBJECT	- Zone's GameLogic`
+<br />`OUTPUT: ARRAY (List of zone's groups templates)`
+<br /><br />Returns the list of the zone's groups templates
+
+##### dzn_fnc_dynai_setGroupTemplates
+`[@Zone, @Templates] call dzn_fnc_dynai_setGroupTemplates`
+<br /><br />`INPUT:`
+<br />`0: OBJECT	- Zone's GameLogic`
+<br />`1: ARRAY	- List of the new group templates`
+<br />`OUTPUT: NULL`
+<br /><br />Update zone with new group templates. For active zone - does nothing, but for inactive zone - allows to change what units will be spawned in zone.
