@@ -62,7 +62,7 @@
 <br /><br />Returns the list of zone's keypoints (Pos3d)
 
 ##### dzn_fnc_dynai_setZoneKeypoints
-`[@Zone, @List of Keypoint] call dzn_fnc_dynai_getZoneKeypoints`
+`[@Zone, @List of Keypoint] call dzn_fnc_dynai_setZoneKeypoints`
 <br /><br />`INPUT:`
 <br />`0: OBJECT	- Zone's GameLogic`
 <br />`1: ARRAY	- List of POS3d of new keypoints (e.g. [[100,100,0], [200,200,0]])`
