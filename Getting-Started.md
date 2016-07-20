@@ -56,7 +56,7 @@ Features:
 - <tt>dzn_dynai_allowGroupResponse</tt> - if true - groups can call and provide reinforcement to each other.
 - <tt>dzn_dynai_forceGroupResponse</tt> - if true - all editor-placed groups will call and provide reinforcements.
 - <tt>dzn_dynai_responseDistance</tt> - max. distance for groups to response to reinforcement call.
-- <tt>dzn_dynai_complexSkill/tt> - if true - <tt>dzn_dynai_skill</tt> will use detailed skill values, if false - single number will be used to define units skill.
+- <tt>dzn_dynai_complexSkill</tt> - if true - <tt>dzn_dynai_skill</tt> will use detailed skill values, if false - single number will be used to define units skill.
 - <tt>dzn_dynai_allowedHouses</tt> - list of allowed buildings for In building unit behaviour (you can restrict specific buildings here).
 - <tt>dzn_dynai_enableCaching</tt> - if true - unit caching will be used.
 - <tt>dzn_dynai_cacheDistance</tt> - max. distance from players where units are not cahced, all units outside this distance will be cached
