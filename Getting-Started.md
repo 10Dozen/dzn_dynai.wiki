@@ -15,7 +15,7 @@ Features:
 - Download latest <tt>master</tt> branch from repository
 - Extract files to your mission folder
 
-**dzn_dynai** also includes dzn_commonFunctions (obligatory) and dzn_gear (not obligatory, but allows to easilygear up spawned units with custom gear).
+**dzn_dynai** also includes **dzn_commonFunctions** (obligatory) and **dzn_gear** (not obligatory, but allows to easily gear up spawned units with custom gear).
 
 #### Step 1: Editor objects
 - Place single GameLogic object and name it - <tt>dzn_dynai_core</tt>.
@@ -52,7 +52,7 @@ Features:
 - If there are several zones - do not forget to separate arrays with comma
 
 #### Step 3: Setup of dzn_dynai_init
-- Open <tt>dzn_dynai\dzn_dynai_init.sqf</tt> file
+- Open <tt>dzn_dynai\Settings.sqf</tt> file
 - <tt>dzn_dynai_allowGroupResponse</tt> - if true - groups can call and provide reinforcement to each other.
 - <tt>dzn_dynai_forceGroupResponse</tt> - if true - all editor-placed groups will call and provide reinforcements.
 - <tt>dzn_dynai_responseDistance</tt> - max. distance for groups to response to reinforcement call.
