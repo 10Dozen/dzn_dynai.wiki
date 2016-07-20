@@ -51,7 +51,7 @@ Features:
 - Click <tt>Create Zone Config</tt> button and copy generated array to <tt>dzn_dynai\Zones.sqf</tt> file.
 - If there are several zones - do not forget to separate arrays with comma
 
-#### Step 3: Setup of dzn_dynai_init
+#### Step 3: Setup of dzn_dynai settings
 - Open <tt>dzn_dynai\Settings.sqf</tt> file
 - <tt>dzn_dynai_allowGroupResponse</tt> - if true - groups can call and provide reinforcement to each other.
 - <tt>dzn_dynai_forceGroupResponse</tt> - if true - all editor-placed groups will call and provide reinforcements.
