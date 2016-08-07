@@ -32,21 +32,19 @@ Features:
          Name - a name of GameLogic object (e.g. NATO_BasePatrol)
          Side  - side of the zone. Default Arma3 unit classnames of selected side will be used at Unit References section.
          Is Zone Active - if checked - activates zone on mission start.
-         
-         Unit References - section that describe what groups will be spawned in zone:
-                  Count of groups - number of the groups of given type that will be spawned in zone.
-                  Add Unit - button to add infantry unit to group template:
-                           Class of unit - unit classname, pre-populated if Side is chosen.
-                           Kit for unit - name of dzn_gear kit that will be assigned to this unit.
-                           Patrol/In building/In Vehicle - type of unit behaviour. Patrol - unit will move on foot, In building - unit will hold position inside buildings, In Vehicle - unit will take specified role in vehicle.
-                  Add Vehicle - button to add vehicle unit to group template (just vehicle, crew should be assigned as Infantry - In Vehicle - "driver"/"gunner"/"commander"/"cargo"):
-                           Class of unit - vehicle classname.
-                           Kit for unit - name of dzn_gear kit that will be assigned to this vehicle.
-         
+
          Speed Mode - speed of the units.
          Behavior - behavior settings for units.
          Combat Mode - combat settings for units (use Yellow or Red to make units faster in engaging).
          Formation - formation of groups.
+
+         Group Templates - section that describe what groups will be spawned in zone:
+                  Count of groups - number of the groups of given type that will be spawned in zone.
+                  Edit Group - button to add infantry/vehicle to group template:
+                           Class of unit - unit/vehicle classname, for unit - prepopulated if Side is chosen.
+                           Kit for unit - name of dzn_gear kit that will be assigned to this unit.
+                           Patrol/In building/In Vehicle - type of unit behavior. Patrol - unit will move on foot, In building - unit will hold position inside buildings, In Vehicle - unit will take specified role in vehicle.                     
+         
 
 - Click <tt>Create Zone Config</tt> button and copy generated array to <tt>dzn_dynai\Zones.sqf</tt> file.
 - If there are several zones - do not forget to separate arrays with comma
