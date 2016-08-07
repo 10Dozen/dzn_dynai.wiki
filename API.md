@@ -49,7 +49,7 @@
 <br />    
 
     [PatrolZone, [1024, 1024, 0], 0] call dzn_fnc_dynai_moveZone;
-    [PatrolZone, getPosATL Base, 0] call dzn_fnc_dynai_moveZone;
+    [PatrolZone, getPosATL Base, 90] call dzn_fnc_dynai_moveZone;
 
 ##### dzn_fnc_dynai_addNewZone 
 `[@Name, @Side, @IsActive, @Area, @Keypoints, @Tamplates, @Behaviour] spawn dzn_fnc_dynai_addNewZone `
