@@ -24,6 +24,9 @@
 <br />`0: OBJECT	- Zone's GameLogic`
 <br />`OUTPUT: NULL`
 <br /><br />Activates given zone (spawn units, set group waypoints)
+<br />    
+
+    PatrolZone call dzn_fnc_dynai_activateZone
 
 ##### dzn_fnc_dynai_isActive
 `@IsActive? = @ZoneLogic call dzn_fnc_dynai_isActive`
@@ -31,6 +34,9 @@
 <br />`0: OBJECT	- Zone's GameLogic`
 <br />`OUTPUT: BOOLEAN (true - if zone was activated, false - if zone is inactive)`
 <br /><br />Return true if zone was already activated.
+<br />    
+
+    private _isActive = PatrolZone call dzn_fnc_dynai_isActive
 
 ##### dzn_fnc_dynai_moveZone
 `[@Zone, @Pos3d, @Direction] call dzn_fnc_dynai_moveZone`
@@ -40,6 +46,10 @@
 <br />`2: NUMBER	- (Optional) New direction of the zone (zone will be rotated on given angle)`
 <br />`OUTPUT: NULL`
 <br /><br />Moves inactive zone to new position. Zone can be rotated on given angle
+<br />    
+
+    [PatrolZone, [1024, 1024, 0], 0] call dzn_fnc_dynai_moveZone;
+    [PatrolZone, getPosATL Base, 0] call dzn_fnc_dynai_moveZone;
 
 ##### dzn_fnc_dynai_addNewZone 
 `[@Name, @Side, @IsActive, @Area, @Keypoints, @Tamplates, @Behaviour] spawn dzn_fnc_dynai_addNewZone `
@@ -60,6 +70,9 @@
 <br />`0: OBJECT	- Zone's GameLogic`
 <br />`OUTPUT: ARRAY (List of POS3d)`
 <br /><br />Returns the list of zone's keypoints (Pos3d)
+<br />    
+
+    private _keypoints =  PatrolZone call dzn_fnc_dynai_getZoneKeypoints;
 
 ##### dzn_fnc_dynai_setZoneKeypoints
 `[@Zone, @List of Keypoint] call dzn_fnc_dynai_setZoneKeypoints`
@@ -68,6 +81,10 @@
 <br />`1: ARRAY	- List of POS3d of new keypoints (e.g. [[100,100,0], [200,200,0]])`
 <br />`OUTPUT: NULL`
 <br /><br />Updates zone's keypoints with new values. If zone already activated - force zone's groups to acquire new waypoints.
+<br />    
+
+    [ PatrolZone, [[1024, 1024, 0], [2024, 2024, 0]] ] call dzn_fnc_dynai_setZoneKeypoints;
+    [ PatrolZone, [getPosATL Base, getPosATL Bay] ] call dzn_fnc_dynai_setZoneKeypoints;
 
 ##### dzn_fnc_dynai_getGroupTemplates
 `@Templates = @Zone call dzn_fnc_dynai_getGroupTemplates`
@@ -75,6 +92,9 @@
 <br />`0: OBJECT	- Zone's GameLogic`
 <br />`OUTPUT: ARRAY (List of zone's groups templates)`
 <br /><br />Returns the list of the zone's groups templates
+<br />    
+
+    private _templates =  PatrolZone call dzn_fnc_dynai_getGroupTemplates;
 
 ##### dzn_fnc_dynai_setGroupTemplates
 `[@Zone, @Templates] call dzn_fnc_dynai_setGroupTemplates`
@@ -83,6 +103,14 @@
 <br />`1: ARRAY	- List of the new group templates`
 <br />`OUTPUT: NULL`
 <br /><br />Update zone with new group templates. For active zone - does nothing, but for inactive zone - allows to change what units will be spawned in zone.
+<br />    
+
+    [
+        PatrolZone
+        , [ 
+            [2,[["O_Soldier_F", [], "kit_nato_r"],["O_Soldier_F", [], "kit_nato_r"]] 
+        ] 
+    ] call dzn_fnc_dynai_getGroupTemplates;
 
 ##### dzn_fnc_dynai_getZoneVar
 `@Property = [@Zone, @PropertyName] call dzn_fnc_dynai_getZoneVar`
