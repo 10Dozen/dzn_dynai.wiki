@@ -25,7 +25,7 @@ Features:
 - Synchronize trigger(s) with GameLogic.
 
 #### Step 2: DynAI Helper
-- Go to <tt>tools</tt> and open <tt>xmlDynai.html</tt> file with any browser (e.g. Google Chrome).
+- Go to <tt>dzn_dynai/Tools</tt> and open <tt>DynAI-Helper.html.html</tt> file with any browser (e.g. Google Chrome).
 - Populate all fields:
 <br />    
 
