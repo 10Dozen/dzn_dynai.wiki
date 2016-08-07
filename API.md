@@ -157,6 +157,10 @@
 <br />`0: OBJECT or GROUP	- Unit or group to add as supporter`
 <br />`OUTPUT: NULL`
 <br /><br />Add unit's group to Reinforcement Response system
+<br />    
+
+    (group _unit) call dzn_fnc_dynai_addGroupAsSupporter;
+    _unit call dzn_fnc_dynai_addGroupAsSupporter;
 
 ##### dzn_fnc_dynai_addUnitBehavior
 `[@Unit, @Behavior] call dzn_fnc_dynai_addUnitBehavior`
@@ -165,6 +169,10 @@
 <br />`1: STRING	- Behavior type (e.g. "indoor", "vehicle hold")`
 <br />`OUTPUT: NULL`
 <br /><br />Adds behavior script to unit. "Indoor" -- behavior for units inside the buildings/sentries; "Vehicle Hold" 	-- vehicle/turret behaviour (rotation);
+<br />    
+
+    [_unit, "Indoor"] call dzn_fnc_dynai_addUnitBehavior;
+    [_vehicle, "Vehicle Hold"] call dzn_fnc_dynai_addUnitBehavior;
 
 ##### dzn_fnc_dynai_moveGroups
 `[@Zone, [@Pos3d], @Type] call dzn_fnc_dynai_moveGroups`
@@ -174,6 +182,11 @@
 <br />`2: STRING	- Type of the movement ("PATROL","SAD","RANDOM SAD")`
 <br />`OUTPUT: NULL`
 <br /><br />Moves all zone's groups through given list of positions (or random points). Type: "PATROL" - random order of poses;  "SAD" - move through given poses and SAD on last one "RANDOM SAD" - SAD on random poses
+<br />    
+
+    [PatrolZone, [], "SAD"] call dzn_fnc_dynai_moveGroups;
+    [PatrolZone, [ [1000,1000,0], [1050,1050,0] ], "PATROL"] call dzn_fnc_dynai_moveGroups;
+    [PatrolZone, [ getPosATL Base, getPosATL Bay ], "PATROL"] call dzn_fnc_dynai_moveGroups;
 
 ##### dzn_fnc_dynai_setGroupsMode
 `[@Zone, @Template or [@Behaviour, @Combat, @Speed]] call dzn_fnc_dynai_setGroupsMode`
@@ -182,3 +195,7 @@
 <br />`1: STRING or ARRAY	- Name of the template or array of [Behavior, Combat mode, Speed mode]`
 <br />`OUTPUT: NULL`
 <br /><br />Changes group behavior settings. Templates: "SAFE" - move with limited speed, weapons down. Do not wait for enemy; "AWARE" - move with limited speed, weapons down, wait for enemy; "COMBAT" - move normal speed, weapon up, wait for enemy;
+<br />    
+
+    [PatrolZone, "AWARE"] call dzn_fnc_dynai_setGroupsMode;
+    [PatrolZone, ["LIMITED","SAFE","RED"]] call dzn_fnc_dynai_setGroupsMode;
