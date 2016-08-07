@@ -63,6 +63,19 @@
 <br />`6: ARRAY	- Behavior settings in format [Speed mode, Behavior, Combat mode, Formation]`
 <br />`OUTPUT: NULL`
 <br /><br />Creates new DynAI zone according to passed parameters.
+<br />    
+
+    [
+        "NewPatrolZone"
+        , "EAST"
+        , false
+        , [ [1045,2000,0], 150, 150, 0, false ]
+        , "randomize"
+        , [ 
+            [2,[["O_Soldier_F", [], "kit_nato_r"],["O_Soldier_F", [], "kit_nato_r"]] 
+        ]
+        , ["LIMITED","SAFE","RED","WEDGE"]
+    ] call dzn_fnc_dynai_addNewZone;
 
 ##### dzn_fnc_dynai_getZoneKeypoints
 `@List of Keypoints = @Zone call dzn_fnc_dynai_getZoneKeypoints`
@@ -110,7 +123,7 @@
         , [ 
             [2,[["O_Soldier_F", [], "kit_nato_r"],["O_Soldier_F", [], "kit_nato_r"]] 
         ] 
-    ] call dzn_fnc_dynai_getGroupTemplates;
+    ] call dzn_fnc_dynai_setGroupTemplates;
 
 ##### dzn_fnc_dynai_getZoneVar
 `@Property = [@Zone, @PropertyName] call dzn_fnc_dynai_getZoneVar`
@@ -118,7 +131,10 @@
 <br />`0: OBJECT	- Zone's GameLogic`
 <br />`1: STRING	- Property name (e.g. "isactive", "groups")`
 <br />`OUTPUT: @Property value (can be any format)`
-<br /><br />Returns value of the given property. Properties are: "list" - (array) list of all available properties; "area" - (array) list of zone's locations; "kp"/"points"/"keypoints" - (array) list of zone's keypoints (Pos3ds); "isactive" - (boolean) is zone was activated; "prop"/"properties" - (array) list of zone's basic properties (that were set up with DynAI tool); "init"/"initialized" - (boolean) is zone initialized; "groups" - (array) list of zone's groups  
+<br /><br />Returns value of the given property. Properties are: "list" - (array) list of all available properties; "area" - (array) list of zone's locations; "kp"/"points"/"keypoints" - (array) list of zone's keypoints (Pos3ds); "isactive" - (boolean) is zone was activated; "prop"/"properties" - (array) list of zone's basic properties (that were set up with DynAI tool); "init"/"initialized" - (boolean) is zone initialized; "groups" - (array) list of zone's groups
+<br />    
+
+    private _var = [PatrolZone, "area"] call dzn_fnc_dynai_getZoneVar;
 
 ##### dzn_fnc_dynai_getGroupVar
 `@Property = [@Group, @PropertyName] call dzn_fnc_dynai_getGroupVar`
@@ -127,6 +143,9 @@
 <br />`1: STRING	- Property name (e.g. "wpSet", "units")`
 <br />`OUTPUT: @Property value (can be any format)`
 <br /><br />Returns value of the given property. Properties are: "list" - (array) list of all available properties; "home" - (object) home zone's game logic; "units" - (array) list of group's units; "vehicles" - (array) list of group's vehicles; "wpset" - (boolean) is group already has waypoints
+<br />    
+
+    private _groupVar = [group _unit, "vehicles"] call dzn_fnc_dynai_getGroupVar;
 
 
 ***
