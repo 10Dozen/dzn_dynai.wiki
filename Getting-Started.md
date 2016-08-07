@@ -7,7 +7,7 @@ Features:
 - Units patrol their zones, call for reinforcements if they have loses or met more powerful force
 - CQB units that hold positions in houses and advance when hostiles come close enough
 - Caching of units placed far from players (270+ units per mission)
-- Easy to set up zone via simple html interface (using any modern web browser)
+- Easy to set up zone via user-friendly html interface (using any modern web browser)
 - Ability to create zone both via editor and during the mission via scripts
 - Ability to control spawned units (behavior, assign new waypoints)
 
