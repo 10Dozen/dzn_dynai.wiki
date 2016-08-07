@@ -46,7 +46,7 @@ Features:
                            Patrol/In building/In Vehicle - type of unit behavior. Patrol - unit will move on foot, In building - unit will hold position inside buildings, In Vehicle - unit will take specified role in vehicle.                     
          
 
-- Click <tt>Create Zone Config</tt> button and copy generated array to <tt>dzn_dynai\Zones.sqf</tt> file.
+- Click <tt>Get SQF</tt> button and copy generated array to <tt>dzn_dynai\Zones.sqf</tt> file.
 - If there are several zones - do not forget to separate arrays with comma
 
 #### Step 3: Setup of dzn_dynai settings
