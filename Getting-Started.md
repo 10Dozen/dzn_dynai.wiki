@@ -65,3 +65,5 @@ Features:
 #### Step 4: Scripting
 Wait until dzn_dynai become initialized by <tt>waitUntil { !isNil "dzn_dynai_initialized" && { dzn_dynai_initialized } };</tt> expression.
 <br />After dzn_dynai is initialized - you can use functions like <tt>dzn_fnc_dynai_activateZone</tt>.
+<br />
+<br />When using Behaviour functions (like dzn_fnc_dynai_moveGroups) wait until zone become activated and then additional 20-30 seconds before calling any Behaviour functions (we should wait until all groups became spawned and their waypoints added)
