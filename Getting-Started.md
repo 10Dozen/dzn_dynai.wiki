@@ -23,6 +23,9 @@ Features:
 - Synchronize GameLogic with <tt>dzn_dynai_core</tt> object.
 - Place one or several triggers, that represent area where units will be spawned and what area they will patrol after.
 - Synchronize trigger(s) with GameLogic.
+- If you want to mark key points for zone (points that will be used to create waypoints for zone's groups) -- place several (2+) Location - Area objects (Location_Area_F). Keypoints may be placed outside the zone to make groups advance from their home zone to keypoints.
+- Synchronize Location Area(s) with zone's GameLogic.
+
 
 #### Step 2: DynAI Helper
 - Go to <tt>dzn_dynai/Tools</tt> and open <tt>DynAI-Helper.html.html</tt> file with any browser (e.g. Google Chrome).
