@@ -23,7 +23,8 @@ Features:
 - Synchronize GameLogic with <tt>dzn_dynai_core</tt> object.
 - Place one or several triggers, that represent area where units will be spawned and what area they will patrol after.
 - Synchronize trigger(s) with GameLogic.
-- If you want to mark key points for zone (points that will be used to create waypoints for zone's groups) -- place several (2+) Location - Area objects (Location_Area_F). Keypoints may be placed outside the zone to make groups advance from their home zone to keypoints.
+- If you want to mark **keypoints** for zone (points that will be used to create waypoints for zone's groups) -- place several (2+) Location - Area objects (Location_Area_F) and sync them with zone's GameLogic. Keypoints may be placed outside the zone to make groups advance from their home zone to keypoints.
+- If you want to mark **specific vehicle positions** for zone (points that will be used to initially place vehicles in 'vehicle hold'/'vehicle patrol'/'vehicle advance' behavior) -- place several Location - Outpost object (LocationOutpost_F)  and sync them with zone's GameLogic. 
 - Synchronize Location Area(s) with zone's GameLogic.
 
 
@@ -53,7 +54,7 @@ Features:
 - If there are several zones - do not forget to separate arrays with comma
 
 #### Step 3: Setup of dzn_dynai settings
-- Open <tt>dzn_dynai\Settings.sqf</tt> file
+Open <tt>dzn_dynai\Settings.sqf</tt> file
 - <tt>dzn_dynai_allowGroupResponse</tt> - if true - groups can call and provide reinforcement to each other.
 - <tt>dzn_dynai_forceGroupResponse</tt> - if true - all editor-placed groups will call and provide reinforcements.
 - <tt>dzn_dynai_responseDistance</tt> - max. distance for groups to response to reinforcement call.
