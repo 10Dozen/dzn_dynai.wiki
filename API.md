@@ -18,7 +18,7 @@
 
 ***
 ### DynAI Basic Functions
-##### dzn_fnc_dynai_activateZone
+#### dzn_fnc_dynai_activateZone
 `@ZoneLogic call dzn_fnc_dynai_activateZone`
 <br /><br />`INPUT:`
 <br />`0: OBJECT	- Zone's GameLogic`
@@ -28,7 +28,7 @@
 
     PatrolZone call dzn_fnc_dynai_activateZone
 
-##### dzn_fnc_dynai_isActive
+#### dzn_fnc_dynai_isActive
 `@IsActive? = @ZoneLogic call dzn_fnc_dynai_isActive`
 <br /><br />`INPUT:`
 <br />`0: OBJECT	- Zone's GameLogic`
@@ -38,7 +38,7 @@
 
     private _isActive = PatrolZone call dzn_fnc_dynai_isActive
 
-##### dzn_fnc_dynai_moveZone
+#### dzn_fnc_dynai_moveZone
 `[@Zone, @Pos3d, @Direction] call dzn_fnc_dynai_moveZone`
 <br /><br />`INPUT:`
 <br />`0: OBJECT	- Zone's GameLogic`
@@ -51,7 +51,7 @@
     [PatrolZone, [1024, 1024, 0], 0] call dzn_fnc_dynai_moveZone;
     [PatrolZone, getPosATL Base, 90] call dzn_fnc_dynai_moveZone;
 
-##### dzn_fnc_dynai_addNewZone 
+#### dzn_fnc_dynai_addNewZone 
 `[@Name, @Side, @IsActive, @Area, @Keypoints, @Tamplates, @Behaviour] spawn dzn_fnc_dynai_addNewZone `
 <br /><br />`INPUT:`
 <br />`0: STRING	- Zone's name`
@@ -77,7 +77,7 @@
         , ["LIMITED","SAFE","RED","WEDGE"]
     ] call dzn_fnc_dynai_addNewZone;
 
-##### dzn_fnc_dynai_getZoneKeypoints
+#### dzn_fnc_dynai_getZoneKeypoints
 `@List of Keypoints = @Zone call dzn_fnc_dynai_getZoneKeypoints`
 <br /><br />`INPUT:`
 <br />`0: OBJECT	- Zone's GameLogic`
@@ -87,7 +87,7 @@
 
     private _keypoints =  PatrolZone call dzn_fnc_dynai_getZoneKeypoints;
 
-##### dzn_fnc_dynai_setZoneKeypoints
+#### dzn_fnc_dynai_setZoneKeypoints
 `[@Zone, @List of Keypoint] call dzn_fnc_dynai_setZoneKeypoints`
 <br /><br />`INPUT:`
 <br />`0: OBJECT	- Zone's GameLogic`
@@ -99,7 +99,7 @@
     [ PatrolZone, [[1024, 1024, 0], [2024, 2024, 0]] ] call dzn_fnc_dynai_setZoneKeypoints;
     [ PatrolZone, [getPosATL Base, getPosATL Bay] ] call dzn_fnc_dynai_setZoneKeypoints;
 
-##### dzn_fnc_dynai_getGroupTemplates
+#### dzn_fnc_dynai_getGroupTemplates
 `@Templates = @Zone call dzn_fnc_dynai_getGroupTemplates`
 <br /><br />`INPUT:`
 <br />`0: OBJECT	- Zone's GameLogic`
@@ -109,7 +109,7 @@
 
     private _templates =  PatrolZone call dzn_fnc_dynai_getGroupTemplates;
 
-##### dzn_fnc_dynai_setGroupTemplates
+#### dzn_fnc_dynai_setGroupTemplates
 `[@Zone, @Templates] call dzn_fnc_dynai_setGroupTemplates`
 <br /><br />`INPUT:`
 <br />`0: OBJECT	- Zone's GameLogic`
@@ -125,7 +125,7 @@
         ] 
     ] call dzn_fnc_dynai_setGroupTemplates;
 
-##### dzn_fnc_dynai_getZoneVar
+#### dzn_fnc_dynai_getZoneVar
 `@Property = [@Zone, @PropertyName] call dzn_fnc_dynai_getZoneVar`
 <br /><br />`INPUT:`
 <br />`0: OBJECT	- Zone's GameLogic`
@@ -136,7 +136,7 @@
 
     private _var = [PatrolZone, "area"] call dzn_fnc_dynai_getZoneVar;
 
-##### dzn_fnc_dynai_getGroupVar
+#### dzn_fnc_dynai_getGroupVar
 `@Property = [@Group, @PropertyName] call dzn_fnc_dynai_getGroupVar`
 <br /><br />`INPUT:`
 <br />`0: GROUP	- Zone's group`
@@ -151,7 +151,7 @@
 ***
 ### DynAI Behavior Functions
 
-##### dzn_fnc_dynai_addGroupAsSupporter
+#### dzn_fnc_dynai_addGroupAsSupporter
 `@Unit call dzn_fnc_dynai_addGroupAsSupporter`
 <br /><br />`INPUT:`
 <br />`0: OBJECT or GROUP	- Unit or group to add as supporter`
@@ -162,7 +162,7 @@
     (group _unit) call dzn_fnc_dynai_addGroupAsSupporter;
     _unit call dzn_fnc_dynai_addGroupAsSupporter;
 
-##### dzn_fnc_dynai_addUnitBehavior
+#### dzn_fnc_dynai_addUnitBehavior
 `[@Unit, @Behavior] call dzn_fnc_dynai_addUnitBehavior`
 <br /><br />`INPUT:`
 <br />`0: OBJECT	- Unit to add behavior`
@@ -174,7 +174,7 @@
     [_unit, "Indoor"] call dzn_fnc_dynai_addUnitBehavior;
     [_vehicle, "Vehicle Hold"] call dzn_fnc_dynai_addUnitBehavior;
 
-##### dzn_fnc_dynai_moveGroups
+#### dzn_fnc_dynai_moveGroups
 `[@Zone, [@Pos3d], @Type] call dzn_fnc_dynai_moveGroups`
 <br /><br />`INPUT:`
 <br />`0: OBJECT	- Zone's GameLogic`
@@ -188,7 +188,7 @@
     [PatrolZone, [ [1000,1000,0], [1050,1050,0] ], "PATROL"] call dzn_fnc_dynai_moveGroups;
     [PatrolZone, [ getPosATL Base, getPosATL Bay ], "PATROL"] call dzn_fnc_dynai_moveGroups;
 
-##### dzn_fnc_dynai_setGroupsMode
+#### dzn_fnc_dynai_setGroupsMode
 `[@Zone, @Template or [@Behaviour, @Combat, @Speed]] call dzn_fnc_dynai_setGroupsMode`
 <br /><br />`INPUT:`
 <br />`0: OBJECT	- Zone's Game Logic`
