@@ -3,6 +3,7 @@
 - [dzn_fnc_dynai_isActive](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_isactive)
 - [dzn_fnc_dynai_moveZone](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_movezone)
 - [dzn_fnc_dynai_addNewZone](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_addnewzone)
+- [dzn_fnc_dynai_deactivateZone](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_deactivatezone)
 - [dzn_fnc_dynai_getZoneKeypoints](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_getzonekeypoints)
 - [dzn_fnc_dynai_setZoneKeypoints](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_setzonekeypoints)
 - [dzn_fnc_dynai_getGroupTemplates](https://github.com/10Dozen/dzn_dynai/wiki/API#dzn_fnc_dynai_getgrouptemplates)
@@ -80,6 +81,18 @@
         ]
         , ["LIMITED","SAFE","RED","WEDGE"]
     ] call dzn_fnc_dynai_addNewZone;
+
+***
+#### dzn_fnc_dynai_deactivateZone
+`[@Zone, (Optional)@Condition] call dzn_fnc_dynai_deactivateZone`
+<br /><br />`INPUT:`
+<br />`0: OBJECT	- Zone's GameLogic`
+<br />`1: CODE		- (optional) conditional code that returns BOOLEAN`
+<br />`OUTPUT: NULL`
+<br /><br />Deactivates zone and remove all zone's units/vehicles. It's possible to activate zone again. Optionally functions can add new condition for zone activation.
+<br />    
+
+    [Zone1, { time > 600 }] call dzn_fnc_dynai_deactivateZone;
 
 ***
 #### dzn_fnc_dynai_getZoneKeypoints
