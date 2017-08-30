@@ -3,13 +3,13 @@
 <br />`Ctrl + T` - Object Manager
 <br />`Alt + T` - DynAI caching tool
 
-#### DynAI Tool
+### DynAI Tool
 Select units and press `T` key.
 <br />**Join/Split groups** - join/split selected units into groups of given size.
 <br />**Add Task** - adds simple task in given area to group (including - set in building).
 <br />**Behavior** - group combat behavior and DynAI group settings (indoor/vehicle hold)
 
-#### Object Manager
+### Object Manager
 Add or removes object to Zeus interface. There are several options:
 <br />**All Entities** - adds/removes all mission entities (units, vehicles, game logics, etc.)
 <br />**<SIDE> Units** - adds/removes all mission units/vehicles of specific side (BLUFOR/OPFOR/INDEP/CIV)
