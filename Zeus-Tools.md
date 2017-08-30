@@ -18,4 +18,4 @@ Add or removes object to Zeus interface. There are several options:
 <br />Use `SELECT` button to add objects and `DESELECT` to remove objects from Zeus interface.
 
 ### Caching Tool
-Instant Cache/Uncache units and gives ability to make specific units non-cacheable at all.
+Instant Cache/Uncache units and gives ability to make specific units non-cacheable at all. Remember that only non-leader that are not in vehicle can be cached!
