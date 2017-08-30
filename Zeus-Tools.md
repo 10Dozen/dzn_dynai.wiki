@@ -1,6 +1,6 @@
 #### Key bindings
 
-`T` - DynAI tool
-`Ctrl + T` - Object Manager
-`Alt + T` - DynAI caching tool
+<br />`T` - DynAI tool
+<br />`Ctrl + T` - Object Manager
+<br />`Alt + T` - DynAI caching tool
 
