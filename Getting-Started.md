@@ -3,7 +3,7 @@ dzn_dynai (Dynamic AI) is the lite and user-friendly script tool to generate are
 
 Features:
 - Single- and multiplayer compatible
-- Spawn infntry and vehicles with selected crew
+- Spawn infantry and vehicles with selected crew
 - Units patrol their zones, call for reinforcements if they have loses or met more powerful force
 - CQB units that hold positions in houses and advance when hostiles come close enough
 - Caching of units placed far from players (270+ units per mission)
@@ -15,7 +15,7 @@ Features:
 - Download latest <tt>master</tt> branch from repository
 - Extract files to your mission folder
 
-**dzn_dynai** also includes **dzn_commonFunctions** (obligatory) and **dzn_gear** (not obligatory, but allows to easily gear up spawned units with custom gear).
+**dzn_dynai** also depends on **dzn_commonFunctions** (obligatory) and **dzn_gear** (not obligatory, but allows to easily gear up spawned units with custom gear).
 
 #### Step 1: Editor objects
 - Place single GameLogic object and name it - <tt>dzn_dynai_core</tt>.
