@@ -58,7 +58,7 @@ Open <tt>dzn_dynai\Settings.sqf</tt> file
 - <tt>dzn_dynai_allowGroupResponse</tt> - if true - groups can call and provide reinforcement to each other.
 - <tt>dzn_dynai_forceGroupResponse</tt> - if true - all editor-placed groups will call and provide reinforcements.
 - <tt>dzn_dynai_responseDistance</tt> - max. distance for groups to response to reinforcement call.
-- <tt>dzn_dynai_makeZoneAlertOnRequest</tt> - uf true - all zone's groups will be alerted if any reinforcement request will be sent.
+- <tt>dzn_dynai_makeZoneAlertOnRequest</tt> - if true - all zone's groups will be alerted if any reinforcement request will be sent.
 - <tt>dzn_dynai_complexSkill</tt> - if true - <tt>dzn_dynai_skill</tt> will use detailed skill values, if false - single number will be used to define units skill.
 - <tt>dzn_dynai_allowedHouses</tt> - list of allowed buildings for In building unit behaviour (units will be spawned in the buildings of listed types).
 - <tt>zn_dynai_restrictedBuildingClasses</tt> - list of restricted buildings for In building unit behaviour (units will not be spawned in the buildings of listed types).
