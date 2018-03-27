@@ -60,11 +60,11 @@ Open <tt>dzn_dynai\Settings.sqf</tt> file
 - <tt>dzn_dynai_responseDistance</tt> - max. distance for groups to response to reinforcement call.
 - <tt>dzn_dynai_makeZoneAlertOnRequest</tt> - if true - all zone's groups will be alerted if any reinforcement request will be sent.
 - <tt>dzn_dynai_complexSkill</tt> - if true - <tt>dzn_dynai_skill</tt> will use detailed skill values, if false - single number will be used to define units skill.
-- <tt>dzn_dynai_allowedHouses</tt> - list of allowed buildings for In building unit behaviour (units will be spawned in the buildings of listed types).
-- <tt>zn_dynai_restrictedBuildingClasses</tt> - list of restricted buildings for In building unit behaviour (units will not be spawned in the buildings of listed types).
+- <tt>dzn_dynai_allowedHouses</tt> - list of allowed buildings for Indoor unit behaviour (units will be spawned in the buildings of listed types).
+- <tt>zn_dynai_restrictedBuildingClasses</tt> - list of restricted buildings for Indoor unit behaviour (units will not be spawned in the buildings of listed types).
 - <tt>dzn_dynai_enableCaching</tt> - if true - unit caching will be used.
-- <tt>dzn_dynai_cacheDistance</tt> - max. distance from players where units are not cahced, all units outside this distance will be cached
-- <tt>dzn_dynai_enableZeusCompatibility</tt> - if ture - add Dynai Zeus tool for GameMasters (invoke special menu via 'T' key in Zeus mode)
+- <tt>dzn_dynai_cacheDistance</tt> - max. distance from players where units are not cached, all units outside this distance will be cached
+- <tt>dzn_dynai_enableZeusCompatibility</tt> - if true - add Dynai Zeus tool for GameMasters (invoke special menu via 'T' key in Zeus mode)
 
 #### Step 4: Scripting
 Wait until dzn_dynai become initialized by <tt>waitUntil { !isNil "dzn_dynai_initialized" && { dzn_dynai_initialized } };</tt> expression.
