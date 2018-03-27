@@ -35,7 +35,7 @@ Features:
 
          Name - a name of GameLogic object (e.g. NATO_BasePatrol)
          Side  - side of the zone. Default Arma3 unit classnames of selected side will be used at Unit References section.
-         Is Zone Active - if checked - activates zone on mission start.
+         Is Zone Active - if Yes - activates zone on mission start. If No - activation condition should be given (or false for script activation)
 
          Speed Mode - speed of the units.
          Behavior - behavior settings for units.
